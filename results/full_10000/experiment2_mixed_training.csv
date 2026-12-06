@@ -1,0 +1,5 @@
+training_condition,test_source,accuracy,balanced_accuracy,precision,recall,f1,detection_error,tn,fp,fn,tp,accuracy_drop_pp
+mixed_sources,original,0.5,0.5,0.0,0.0,0.0,0.5,3000,0,3000,0,0.0
+mixed_sources,jpeg90,0.5,0.5,0.0,0.0,0.0,0.5,3000,0,3000,0,0.0
+mixed_sources,denoised,0.5,0.5,0.0,0.0,0.0,0.5,3000,0,3000,0,0.0
+mixed_sources,learned_codec,0.5,0.5,0.0,0.0,0.0,0.5,3000,0,3000,0,0.0

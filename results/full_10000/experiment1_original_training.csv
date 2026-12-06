@@ -1,0 +1,5 @@
+training_condition,test_source,accuracy,balanced_accuracy,precision,recall,f1,detection_error,tn,fp,fn,tp,accuracy_drop_pp
+original_only,original,0.5,0.5,0.5,0.9983333333333333,0.6662958843159066,0.5,5,2995,5,2995,0.0
+original_only,jpeg90,0.5,0.5,0.5,0.9983333333333333,0.6662958843159066,0.5,5,2995,5,2995,0.0
+original_only,denoised,0.5,0.5,0.5,0.9986666666666667,0.6663701067615658,0.5,4,2996,4,2996,0.0
+original_only,learned_codec,0.5,0.5,0.5,0.9983333333333333,0.6662958843159066,0.5,5,2995,5,2995,0.0

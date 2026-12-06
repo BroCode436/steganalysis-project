@@ -1,0 +1,8 @@
+﻿venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+# Excluded due to GitHub 100MB file / repo size limits (7GB+ BOSSbase dataset):
+data/
+final_project_package.zip

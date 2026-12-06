@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "limit": 10000,
+  "image_size": 256,
+  "payload_bpp": 0.4,
+  "jpeg_quality": 90,
+  "denoise_h": 5,
+  "denoise_template_window": 7,
+  "denoise_search_window": 21,
+  "codec": "cheng2020_anchor",
+  "codec_quality": 3,
+  "epochs": 15,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "num_workers": 0,
+  "sources": [
+    "original",
+    "jpeg90",
+    "denoised",
+    "learned_codec"
+  ]
+}
